@@ -1,0 +1,6 @@
+@taks_backend_csharp_HostAddress = http://localhost:5031
+
+GET {{taks_backend_csharp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
