@@ -1,6 +1,10 @@
-@taks_backend_csharp_HostAddress = http://localhost:5031
-
-GET {{taks_backend_csharp_HostAddress}}/weatherforecast/
-Accept: application/json
+GET http://localhost:5000/api/tareas
 
 ###
+
+POST http://localhost:5000/api/tareas
+Content-Type: application/json
+
+{
+  "titulo": "Estudiar C# para la entrevista"
+}

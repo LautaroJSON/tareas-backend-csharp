@@ -47,7 +47,7 @@ public class TareasController : ControllerBase
     [HttpPost]
     public ActionResult<TareaDto> Crear(CreateTareaDto dto)
     {
-        var tarea = new Tarea { Titulo = dto.Titulo };
+        var tarea = new Tarea { Titulo = dto.Titulo, Descripcion = dto.Descripcion };
         var nuevaTarea = _tareaService.Create(tarea);
         var resultado = MapearADto(nuevaTarea);
         return CreatedAtAction(nameof(ObtenerPorId), new { id = resultado.Id }, resultado);
